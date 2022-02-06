@@ -1,3 +1,12 @@
-### FP4 Factory specifications
+### FP4 Battery specifications
 
-This page collects all the data about the Fairphone 4 battery pack.
+#### Factory given data
+* Model: F4AC1
+* Typical Capacity: 3905mAh
+* Nominal Voltage: 3.85V
+* Limited Charging Voltage: 4.4V
+
+#### Connector data
+* Connector type: **MSD-BT01M-4PIN/MSD-BT01F-4PIN**
+* Pin spacing: **2.0mm** 
+* Pin #: **4 Pins**
