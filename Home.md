@@ -1,4 +1,4 @@
 ***
-# Welcome to the `OpenBattery 🔋` wiki!
+### Welcome to the `OpenBattery 🔋` wiki!
 ***
-Fairphone 4
+[Fairphone 4](https://github.com/UnrealPownament/OpenBattery/wiki/Fairphone-4)
