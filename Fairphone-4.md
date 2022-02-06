@@ -2,11 +2,15 @@
 
 #### Factory given data
 * Model: **F4AC1**
-* Typical Capacity: **3905mAh**
+* Typical Capacity: **3905mAh / 15.03Wh**
 * Nominal Voltage: **3.85V**
 * Limited Charging Voltage: **4.4V**
 
-#### Connector data
+#### Battery Connector data
 * Connector type: **MSD-BT01M-4PIN/MSD-BT01F-4PIN**
 * Pin spacing: **2.0mm** 
-* Pin #: **4 Pins**
+* Pins:
+  * V+
+  * BSI
+  * BTemp
+  * GND
