@@ -6,4 +6,4 @@
 ---
 #### External References
 
-* <https://www.reddit.com/r/AskElectronics/wiki/batteries#wiki_balancing>
+* <https://www.reddit.com/r/AskElectronics/wiki/batteries>
