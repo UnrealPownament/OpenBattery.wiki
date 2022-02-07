@@ -1,4 +1,4 @@
-### Welcome to the OpenBattery wiki!
+## Welcome
 
 Here you will find useful informations about the project, and the design process itself.
 
