@@ -8,7 +8,7 @@
 ---
 #### Battery Connector data
 
-* Connector type: **MSD-BT01M-4PIN/MSD-BT01F-4PIN**
+* Connector type: **MSD-BT01M-4PIN/MSD-BT01F-4PIN** (JLCPCB Part #C545268)
 * Pin spacing: **2.0mm** 
 * Pins:
   * V+
